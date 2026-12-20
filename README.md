@@ -10,9 +10,10 @@ A clean Flutter weather app that shows current conditions and a 7-day forecast f
 - Gradient UI that works on mobile and web
 
 ## Screenshots
-| Home | Search |
-|------|--------|
-| ![Home](screenshots\home.png) | ![Search](screenshots\search.png) |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Aleezay-hub/weather_app/main/screenshots/home.png" width="250" alt="Home screen" />
+  <img src="https://raw.githubusercontent.com/Aleezay-hub/weather_app/main/screenshots/search.png" width="250" alt="Search screen" />
+</p>
 
 ## Tech Stack
 - Flutter and Dart
