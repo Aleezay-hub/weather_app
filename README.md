@@ -12,7 +12,7 @@ A clean Flutter weather app that shows current conditions and a 7-day forecast f
 ## Screenshots
 | Home | Search |
 |------|--------|
-| ![Home](lib/screenshots/home.png) | ![Search](lib\screenshots\search.png) |
+| ![Home](screenshots\home.png) | ![Search](screenshots\search.png) |
 
 ## Tech Stack
 - Flutter and Dart
